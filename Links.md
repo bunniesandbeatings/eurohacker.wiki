@@ -1,0 +1,2 @@
+# Impedance
+[Muffwigler 1](https://www.muffwiggler.com/forum/viewtopic.php?t=12112&sid=c442ccb9adcdb164450c932fc0f7a6b9)
